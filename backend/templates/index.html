@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amateur Finder</title>
+  <style>
+    body { font-family: sans-serif; padding: 2rem; background: #111; color: #eee; }
+    input, textarea { width: 100%; margin-bottom: 1rem; padding: 0.5rem; }
+    button { padding: 0.5rem 1rem; }
+    .section { margin-bottom: 2rem; }
+  </style>
+</head>
+<body>
+  <h1>🎯 Amateur Finder</h1>
+
+  <form action="/search" method="post" enctype="multipart/form-data">
+    <div class="section">
+      <label>Paste keywords or URLs:</label>
+      <textarea name="search_input" rows="4" placeholder="Paste keywords or URLs here..."></textarea>
+    </div>
+
+    <div class="section">
+      <label>Upload image or video:</label>
+      <input type="file" name="media_file" accept="image/*,video/*" />
+    </div>
+
+    <div class="section">
+      <label>Google Drive / Dropbox Link:</label>
+      <input type="text" name="external_link" placeholder="Paste external file URL..." />
+    </div>
+
+    <button type="submit">Search All Sources</button>
+  </form>
+
+  <div class="section">
+    <h2>Results</h2>
+    <div id="results">
+      Results will show here...
+    </div>
+  </div>
+</body>
+</html>
+
